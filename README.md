@@ -1,2 +1,1 @@
-# pluginlicense.github.io
-Plugin License
+license: true
